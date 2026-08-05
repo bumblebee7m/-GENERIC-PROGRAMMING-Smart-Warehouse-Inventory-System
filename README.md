@@ -6,25 +6,55 @@
 
 ---
 
-This repository contains the solution for **Case Study Activity 1: TRIAL**. It demonstrates the concept of Generic Programming in Python using type hints (`Generic` and `TypeVar`).
+This repository contains the full implementation and solutions for **Case Study Activities 1 & 2** under the Generic Programming module for the Smart Warehouse Inventory System.
 
 ## Overview
 
-The activity requires building a generic container class, `Storage[T]`, capable of storing and retrieving a single item of any data type without restricting the class to a specific concrete type.
+Modern warehouse and logistics platforms handle diverse categories of goods, ranging from electronic components to bulk stock quantities and batch serial numbers. This repository demonstrates how generic programming concepts in Python (`typing.Generic` and `typing.TypeVar`) eliminate redundant class structures by creating reusable, type-consistent container classes.
 
-### Class Structure: `Storage[T]`
+---
 
-* **`store(item: T)`**: Accepts and stores a single item of type `T`.
-* **`retrieve() -> T`**: Returns the currently stored item.
+## Content & Activities
 
-## Demonstration Types
+### Activity 1: Generic Storage Class (`trial-warehouse-inventory-system.ipynb`)
 
-The implementation demonstrates storage and retrieval across three distinct data types:
+* **Focus:** Basic single-item generic container `Storage[T]`.
+* **Core Operations:**
+* `store(item: T)`: Stores a single item of type `T`.
+* `retrieve() -> T`: Returns the stored item.
 
-1. **Integer** (`Storage[int]`)
-2. **String** (`Storage[str]`)
-3. **List** (`Storage[list]`)
+
+* **Demonstration Types:** Standard Integer (`int`), String (`str`), and List (`list`).
+
+### Activity 2: Multi-Item Warehouse Inventory System (`generic-warehouse-inventory-system.ipynb`)
+
+* **Focus:** Expanding generic structures to hold multiple items while maintaining generic type consistency (`Inventory[T]`).
+* **Core Operations:**
+* `store(item: T)`: Appends an item to internal storage.
+* `retrieve(index: int) -> T`: Retrieves an item at a specified index.
+* `display()`: Outputs the index, data type (`type(item).__name__`), and value of every entry.
+
+
+* **Demonstration Types:**
+* `Inventory[str]` for product names
+* `Inventory[int]` for stock quantities
+* `Inventory[float]` for unit prices
+* `Inventory[list]` for serial number batches
+
+
+
+---
 
 ## File Structure
 
-* `trial-warehouse-inventory-system.ipynb`: Jupyter Notebook containing the class implementation and demonstration test cases.
+```text
+GENERIC-PROGRAMMING-Smart-Warehouse-Inventory-System/
+├── trial-warehouse-inventory-system.ipynb
+├── generic-warehouse-inventory-system.ipynb
+└── README.md
+
+```
+
+## Collaborators
+
+* **MatthewCobbinah**
